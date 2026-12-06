@@ -2,7 +2,7 @@
 
 An AI-driven web security assessment platform that evaluates the cryptographic and TLS security posture of websites, estimates their readiness for the post-quantum cryptography (PQC) era, and provides explainable migration recommendations.
 
-## 🚀 Project Overview
+##  Project Overview
 
 The rapid development of quantum computing creates a long-term risk for widely used public-key cryptographic algorithms such as RSA and ECC. Organizations therefore need a practical way to understand their current cryptographic exposure and identify suitable post-quantum alternatives.
 
@@ -16,7 +16,7 @@ This project provides a web-based assessment framework that:
 6. Provides explainable recommendations so users can understand why a recommendation was made.
 7. Generates an automated PDF security assessment report.
 
-## 🎯 Objectives
+##  Objectives
 
 - Assess the current cryptographic security posture of web applications.
 - Identify cryptographic components that may require future migration.
@@ -25,7 +25,7 @@ This project provides a web-based assessment framework that:
 - Improve transparency through explainable AI.
 - Generate an easy-to-understand security report for technical and non-technical stakeholders.
 
-## 🏗️ High-Level Architecture
+##  High-Level Architecture
 
 ```text
                     ┌─────────────────────┐
